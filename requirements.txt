@@ -1,4 +1,5 @@
 asgiref==3.9.1
+gunicorn==23.0.0
 Django==5.2.5
 django-cors-headers==4.7.0
 djangorestframework==3.16.1
@@ -6,3 +7,10 @@ djangorestframework_simplejwt==5.5.1
 PyJWT==2.10.1
 sqlparse==0.5.3
 tzdata==2025.2
+
+# Pour gérer les fichiers statiques en production
+whitenoise==7.1.0
+
+# Pour PostgreSQL si tu l'utilises
+dj-database-url==1.0.0
+psycopg2-binary==2.9.9
